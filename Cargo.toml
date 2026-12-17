@@ -1,0 +1,13 @@
+[package]
+name = "STR_OVERCLOCK"
+version = "0.3.0"
+edition = "2024"
+
+[[bin]]
+name = "overclock"
+path = "src/main.rs"
+[profile.release]
+lto = true
+strip = true
+[dependencies]
+sha2 = "0.10"

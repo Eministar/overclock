@@ -1,0 +1,5 @@
+fx_version 'cerulean'
+game 'gta5'
+dependency 'spawnmanager'
+client_script 'scene.lua'
+server_script 'collect.lua'

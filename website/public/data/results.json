@@ -1,0 +1,1502 @@
+[
+  {
+    "group": "Events",
+    "title": "Lua scheduler",
+    "unit": "ms",
+    "reference": 55.5,
+    "candidate": 43.0,
+    "pairs": [
+      [
+        55.5,
+        43.0
+      ]
+    ],
+    "labels": [
+      "Reference B",
+      "Variant C"
+    ],
+    "method": "Median per 10,000 local events",
+    "sample": "1 pair · 10 rounds",
+    "status": "Preliminary",
+    "limit": "First block excluded due to concurrent builds.",
+    "source": "matrix-20261217-100724/summary.csv",
+    "higher": false,
+    "change": -22.522522522522525,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Events",
+    "title": "Native dispatch",
+    "unit": "ms",
+    "reference": 55.5,
+    "candidate": 52.0,
+    "pairs": [
+      [
+        55.5,
+        52.0
+      ]
+    ],
+    "labels": [
+      "Reference B",
+      "Variant D"
+    ],
+    "method": "Median per 10,000 local events",
+    "sample": "1 pair · 10 rounds",
+    "status": "Preliminary",
+    "limit": "First block excluded due to concurrent builds.",
+    "source": "matrix-20261217-100724/summary.csv",
+    "higher": false,
+    "change": -6.3063063063063085,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Native calls",
+    "title": "Integer · 00000123",
+    "unit": "ms",
+    "reference": 61.375,
+    "candidate": 48.75,
+    "pairs": [
+      [
+        62.5,
+        48.5
+      ],
+      [
+        61.0,
+        49.5
+      ],
+      [
+        62.0,
+        48.0
+      ],
+      [
+        60.0,
+        49.0
+      ]
+    ],
+    "labels": [
+      "Reference G",
+      "Parser H"
+    ],
+    "method": "Mean of block medians per 130,000 calls",
+    "sample": "4 pairs · 18 rounds each",
+    "status": "Repeated",
+    "limit": "Relative change and 95% t interval use paired percentages. Exploratory, eight endpoints.",
+    "source": "matrix-20261217-131335/summary.csv",
+    "higher": false,
+    "change": -20.541609377754277,
+    "ci": [
+      -24.139403531197694,
+      -16.94381522431086
+    ],
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Native calls",
+    "title": "Integer · 0",
+    "unit": "ms",
+    "reference": 55.75,
+    "candidate": 50.25,
+    "pairs": [
+      [
+        55.5,
+        49.0
+      ],
+      [
+        55.5,
+        51.0
+      ],
+      [
+        57.0,
+        51.0
+      ],
+      [
+        55.0,
+        50.0
+      ]
+    ],
+    "labels": [
+      "Reference G",
+      "Parser H"
+    ],
+    "method": "Mean of block medians per 130,000 calls",
+    "sample": "4 pairs · 18 rounds each",
+    "status": "Repeated",
+    "limit": "Relative change and 95% t interval use paired percentages. Exploratory, eight endpoints.",
+    "source": "matrix-20261217-131335/summary.csv",
+    "higher": false,
+    "change": -9.859261175050648,
+    "ci": [
+      -12.380454380255198,
+      -7.338067969846098
+    ],
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Native calls",
+    "title": "Missing",
+    "unit": "ms",
+    "reference": 44.75,
+    "candidate": 45.75,
+    "pairs": [
+      [
+        46.0,
+        45.0
+      ],
+      [
+        44.5,
+        45.5
+      ],
+      [
+        45.5,
+        45.5
+      ],
+      [
+        43.0,
+        47.0
+      ]
+    ],
+    "labels": [
+      "Reference G",
+      "Parser H"
+    ],
+    "method": "Mean of block medians per 130,000 calls",
+    "sample": "4 pairs · 18 rounds each",
+    "status": "Inconclusive",
+    "limit": "Relative change and 95% t interval use paired percentages. Exploratory, eight endpoints.",
+    "source": "matrix-20261217-131335/summary.csv",
+    "higher": false,
+    "change": 2.343900887288261,
+    "ci": [
+      -5.575675706290913,
+      10.263477480867436
+    ],
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Native calls",
+    "title": "Timer",
+    "unit": "ms",
+    "reference": 15.625,
+    "candidate": 16.625,
+    "pairs": [
+      [
+        16.0,
+        16.0
+      ],
+      [
+        15.5,
+        16.0
+      ],
+      [
+        16.0,
+        19.0
+      ],
+      [
+        15.0,
+        15.5
+      ]
+    ],
+    "labels": [
+      "Reference G",
+      "Parser H"
+    ],
+    "method": "Mean of block medians per 130,000 calls",
+    "sample": "4 pairs · 18 rounds each",
+    "status": "Inconclusive",
+    "limit": "Relative change and 95% t interval use paired percentages. Exploratory, eight endpoints.",
+    "source": "matrix-20261217-131335/summary.csv",
+    "higher": false,
+    "change": 6.327284946236561,
+    "ci": [
+      -7.0768719314866635,
+      19.731441823959784
+    ],
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Native calls",
+    "title": "Float",
+    "unit": "ms",
+    "reference": 56.5,
+    "candidate": 57.5,
+    "pairs": [
+      [
+        57.0,
+        57.0
+      ],
+      [
+        56.0,
+        57.5
+      ],
+      [
+        58.0,
+        57.0
+      ],
+      [
+        55.0,
+        58.5
+      ]
+    ],
+    "labels": [
+      "Reference G",
+      "Parser H"
+    ],
+    "method": "Mean of block medians per 130,000 calls",
+    "sample": "4 pairs · 18 rounds each",
+    "status": "Inconclusive",
+    "limit": "Relative change and 95% t interval use paired percentages. Exploratory, eight endpoints.",
+    "source": "matrix-20261217-131335/summary.csv",
+    "higher": false,
+    "change": 1.8295174652933262,
+    "ci": [
+      -3.77709126182226,
+      7.436126192408912
+    ],
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Native calls",
+    "title": "Signed",
+    "unit": "ms",
+    "reference": 54.25,
+    "candidate": 54.5,
+    "pairs": [
+      [
+        55.0,
+        54.5
+      ],
+      [
+        53.0,
+        54.0
+      ],
+      [
+        55.0,
+        55.5
+      ],
+      [
+        54.0,
+        54.0
+      ]
+    ],
+    "labels": [
+      "Reference G",
+      "Parser H"
+    ],
+    "method": "Mean of block medians per 130,000 calls",
+    "sample": "4 pairs · 18 rounds each",
+    "status": "Inconclusive",
+    "limit": "Relative change and 95% t interval use paired percentages. Exploratory, eight endpoints.",
+    "source": "matrix-20261217-131335/summary.csv",
+    "higher": false,
+    "change": 0.47169811320754707,
+    "ci": [
+      -1.4381385964980309,
+      2.381534822913125
+    ],
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Native calls",
+    "title": "String",
+    "unit": "ms",
+    "reference": 57.625,
+    "candidate": 57.75,
+    "pairs": [
+      [
+        58.0,
+        58.5
+      ],
+      [
+        57.0,
+        59.0
+      ],
+      [
+        57.0,
+        57.0
+      ],
+      [
+        58.5,
+        56.5
+      ]
+    ],
+    "labels": [
+      "Reference G",
+      "Parser H"
+    ],
+    "method": "Mean of block medians per 130,000 calls",
+    "sample": "4 pairs · 18 rounds each",
+    "status": "Inconclusive",
+    "limit": "Relative change and 95% t interval use paired percentages. Exploratory, eight endpoints.",
+    "source": "matrix-20261217-131335/summary.csv",
+    "higher": false,
+    "change": 0.23800936913459803,
+    "ci": [
+      -4.310160928262457,
+      4.786179666531654
+    ],
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Native calls",
+    "title": "Bool",
+    "unit": "ms",
+    "reference": 58.125,
+    "candidate": 56.875,
+    "pairs": [
+      [
+        58.0,
+        57.0
+      ],
+      [
+        57.5,
+        57.5
+      ],
+      [
+        60.0,
+        56.0
+      ],
+      [
+        57.0,
+        57.0
+      ]
+    ],
+    "labels": [
+      "Reference G",
+      "Parser H"
+    ],
+    "method": "Mean of block medians per 130,000 calls",
+    "sample": "4 pairs · 18 rounds each",
+    "status": "Inconclusive",
+    "limit": "Relative change and 95% t interval use paired percentages. Exploratory, eight endpoints.",
+    "source": "matrix-20261217-131335/summary.csv",
+    "higher": false,
+    "change": -2.097701149425288,
+    "ci": [
+      -7.113406609121112,
+      2.918004310270536
+    ],
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 3600",
+    "title": "CPU time",
+    "unit": "s",
+    "reference": 29.032187643698997,
+    "candidate": 22.639400622600068,
+    "pairs": [
+      [
+        29.032187643698997,
+        22.639400622600068
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "3600 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-125354/process.csv",
+    "higher": false,
+    "change": -22.019653150341867,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 3600",
+    "title": "CPU cycles",
+    "unit": "billion",
+    "reference": 110.4138184,
+    "candidate": 87.42768224,
+    "pairs": [
+      [
+        110.4138184,
+        87.42768224
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "3600 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-125354/process.csv",
+    "higher": false,
+    "change": -20.81816976633063,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 3600",
+    "title": "Busiest thread",
+    "unit": "s",
+    "reference": 26.46875,
+    "candidate": 20.734375,
+    "pairs": [
+      [
+        26.46875,
+        20.734375
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "3600 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-125354/process.csv",
+    "higher": false,
+    "change": -21.66469893742621,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 3600",
+    "title": "Peak working set",
+    "unit": "MiB",
+    "reference": 171.25,
+    "candidate": 167.51171875,
+    "pairs": [
+      [
+        171.25,
+        167.51171875
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "3600 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-125354/process.csv",
+    "higher": false,
+    "change": -2.1829379562043782,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 3600",
+    "title": "Hitch warnings",
+    "unit": "count",
+    "reference": 0.0,
+    "candidate": 0.0,
+    "pairs": [
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "3600 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-125354/process.csv",
+    "higher": false,
+    "change": null,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 3600",
+    "title": "Regular work",
+    "unit": "ms",
+    "reference": 5.157012643340194,
+    "candidate": 3.8976771537783006,
+    "pairs": [
+      [
+        5.157012643340194,
+        3.8976771537783006
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "3401 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-125354/latency.csv",
+    "higher": false,
+    "change": -24.419864302411774,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 3600",
+    "title": "Peak workload P99",
+    "unit": "ms",
+    "reference": 52.0,
+    "candidate": 28.0,
+    "pairs": [
+      [
+        52.0,
+        28.0
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "179 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-125354/latency.csv",
+    "higher": false,
+    "change": -46.15384615384615,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 3600",
+    "title": "Database P99",
+    "unit": "ms",
+    "reference": 14.0,
+    "candidate": 16.0,
+    "pairs": [
+      [
+        14.0,
+        16.0
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "720 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-125354/latency.csv",
+    "higher": false,
+    "change": 14.28571428571428,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 3600",
+    "title": "Wait(0) interval P95",
+    "unit": "ms",
+    "reference": 51.0,
+    "candidate": 51.0,
+    "pairs": [
+      [
+        51.0,
+        51.0
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "3580 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-125354/latency.csv",
+    "higher": false,
+    "change": 0.0,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 3600",
+    "title": "Restart · 1 script",
+    "unit": "ms",
+    "reference": 4.0,
+    "candidate": 3.0,
+    "pairs": [
+      [
+        4.0,
+        3.0
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "5 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-125354/latency.csv",
+    "higher": false,
+    "change": -25.0,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 3600",
+    "title": "Restart · 12 scripts",
+    "unit": "ms",
+    "reference": 4.0,
+    "candidate": 4.0,
+    "pairs": [
+      [
+        4.0,
+        4.0
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "5 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-125354/latency.csv",
+    "higher": false,
+    "change": 0.0,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 3600",
+    "title": "Restart · 64 scripts",
+    "unit": "ms",
+    "reference": 10.0,
+    "candidate": 9.0,
+    "pairs": [
+      [
+        10.0,
+        9.0
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "5 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-125354/latency.csv",
+    "higher": false,
+    "change": -9.999999999999998,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 1200",
+    "title": "CPU time",
+    "unit": "s",
+    "reference": 8.422699741399608,
+    "candidate": 7.473060921700419,
+    "pairs": [
+      [
+        8.422699741399608,
+        7.473060921700419
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "1200 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-102422/process.csv",
+    "higher": false,
+    "change": -11.274755706077045,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 1200",
+    "title": "CPU cycles",
+    "unit": "billion",
+    "reference": 32.81178134,
+    "candidate": 28.97764632,
+    "pairs": [
+      [
+        32.81178134,
+        28.97764632
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "1200 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-102422/process.csv",
+    "higher": false,
+    "change": -11.685238848419077,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 1200",
+    "title": "Busiest thread",
+    "unit": "s",
+    "reference": 7.734375,
+    "candidate": 6.859375,
+    "pairs": [
+      [
+        7.734375,
+        6.859375
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "1200 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-102422/process.csv",
+    "higher": false,
+    "change": -11.313131313131308,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 1200",
+    "title": "Peak working set",
+    "unit": "MiB",
+    "reference": 161.375,
+    "candidate": 160.765625,
+    "pairs": [
+      [
+        161.375,
+        160.765625
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "1200 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-102422/process.csv",
+    "higher": false,
+    "change": -0.3776142525174331,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 1200",
+    "title": "Hitch warnings",
+    "unit": "count",
+    "reference": 0.0,
+    "candidate": 0.0,
+    "pairs": [
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "1200 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-102422/process.csv",
+    "higher": false,
+    "change": null,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 1200",
+    "title": "Regular work",
+    "unit": "ms",
+    "reference": 4.033006244424621,
+    "candidate": 3.3719892952720785,
+    "pairs": [
+      [
+        4.033006244424621,
+        3.3719892952720785
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "1121 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-102422/latency.csv",
+    "higher": false,
+    "change": -16.3901791639018,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 1200",
+    "title": "Peak workload P99",
+    "unit": "ms",
+    "reference": 32.0,
+    "candidate": 34.0,
+    "pairs": [
+      [
+        32.0,
+        34.0
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "59 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-102422/latency.csv",
+    "higher": false,
+    "change": 6.25,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 1200",
+    "title": "Database P99",
+    "unit": "ms",
+    "reference": 14.0,
+    "candidate": 14.0,
+    "pairs": [
+      [
+        14.0,
+        14.0
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "240 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-102422/latency.csv",
+    "higher": false,
+    "change": 0.0,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 1200",
+    "title": "Wait(0) interval P95",
+    "unit": "ms",
+    "reference": 51.0,
+    "candidate": 51.0,
+    "pairs": [
+      [
+        51.0,
+        51.0
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "1180 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-102422/latency.csv",
+    "higher": false,
+    "change": 0.0,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 1200",
+    "title": "Restart · 1 script",
+    "unit": "ms",
+    "reference": 3.0,
+    "candidate": 3.0,
+    "pairs": [
+      [
+        3.0,
+        3.0
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "5 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-102422/latency.csv",
+    "higher": false,
+    "change": 0.0,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 1200",
+    "title": "Restart · 12 scripts",
+    "unit": "ms",
+    "reference": 4.0,
+    "candidate": 5.0,
+    "pairs": [
+      [
+        4.0,
+        5.0
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "5 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-102422/latency.csv",
+    "higher": false,
+    "change": 25.0,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "ESX · 1200",
+    "title": "Restart · 64 scripts",
+    "unit": "ms",
+    "reference": 8.0,
+    "candidate": 8.0,
+    "pairs": [
+      [
+        8.0,
+        8.0
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "ESX + MariaDB · 128 simulated records",
+    "sample": "5 per run · 1 pair",
+    "status": "Preliminary",
+    "limit": "Local events only. Background load varied. No real multiplayer traffic.",
+    "source": "rp-20261217-102422/latency.csv",
+    "higher": false,
+    "change": 0.0,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Client · still",
+    "title": "Average FPS",
+    "unit": "FPS",
+    "reference": 95.13852364563358,
+    "candidate": 109.18588833052155,
+    "pairs": [
+      [
+        95.13852364563358,
+        109.18588833052155
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "1920 × 1080 · GetFrameTime · 45 s",
+    "sample": "4282 / 4914 frames · 1 pair",
+    "status": "Observed",
+    "limit": "Build switch, client crash before E and restart. No causal FPS claim.",
+    "source": "client-results.csv",
+    "higher": true,
+    "change": 14.76516992970247,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Client · still",
+    "title": "1% low",
+    "unit": "FPS",
+    "reference": 43.984910107118594,
+    "candidate": 68.71841529836848,
+    "pairs": [
+      [
+        43.984910107118594,
+        68.71841529836848
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "1920 × 1080 · GetFrameTime · 45 s",
+    "sample": "4282 / 4914 frames · 1 pair",
+    "status": "Observed",
+    "limit": "Build switch, client crash before E and restart. No causal FPS claim.",
+    "source": "client-results.csv",
+    "higher": true,
+    "change": 56.231796611645166,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Client · still",
+    "title": "0.1% low",
+    "unit": "FPS",
+    "reference": 19.456085669036415,
+    "candidate": 35.154574664801125,
+    "pairs": [
+      [
+        19.456085669036415,
+        35.154574664801125
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "1920 × 1080 · GetFrameTime · 45 s",
+    "sample": "4282 / 4914 frames · 1 pair",
+    "status": "Observed",
+    "limit": "Build switch, client crash before E and restart. No causal FPS claim.",
+    "source": "client-results.csv",
+    "higher": true,
+    "change": 80.68677977065155,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Client · still",
+    "title": "Frametime P50",
+    "unit": "ms",
+    "reference": 10.361,
+    "candidate": 9.125,
+    "pairs": [
+      [
+        10.361,
+        9.125
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "1920 × 1080 · GetFrameTime · 45 s",
+    "sample": "4282 / 4914 frames · 1 pair",
+    "status": "Observed",
+    "limit": "Build switch, client crash before E and restart. No causal FPS claim.",
+    "source": "client-results.csv",
+    "higher": false,
+    "change": -11.929350448798381,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Client · still",
+    "title": "Frametime P95",
+    "unit": "ms",
+    "reference": 13.482,
+    "candidate": 11.243,
+    "pairs": [
+      [
+        13.482,
+        11.243
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "1920 × 1080 · GetFrameTime · 45 s",
+    "sample": "4282 / 4914 frames · 1 pair",
+    "status": "Observed",
+    "limit": "Build switch, client crash before E and restart. No causal FPS claim.",
+    "source": "client-results.csv",
+    "higher": false,
+    "change": -16.607328289571278,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Client · still",
+    "title": "Frametime P99",
+    "unit": "ms",
+    "reference": 15.822,
+    "candidate": 12.331,
+    "pairs": [
+      [
+        15.822,
+        12.331
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "1920 × 1080 · GetFrameTime · 45 s",
+    "sample": "4282 / 4914 frames · 1 pair",
+    "status": "Observed",
+    "limit": "Build switch, client crash before E and restart. No causal FPS claim.",
+    "source": "client-results.csv",
+    "higher": false,
+    "change": -22.064214385033498,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Client · city",
+    "title": "Average FPS",
+    "unit": "FPS",
+    "reference": 118.05098949526169,
+    "candidate": 128.64634626157272,
+    "pairs": [
+      [
+        118.05098949526169,
+        128.64634626157272
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "1920 × 1080 · GetFrameTime · 45 s",
+    "sample": "5313 / 5790 frames · 1 pair",
+    "status": "Observed",
+    "limit": "Build switch, client crash before E and restart. No causal FPS claim.",
+    "source": "client-results.csv",
+    "higher": true,
+    "change": 8.975237574553585,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Client · city",
+    "title": "1% low",
+    "unit": "FPS",
+    "reference": 61.84405220554214,
+    "candidate": 77.31488084843751,
+    "pairs": [
+      [
+        61.84405220554214,
+        77.31488084843751
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "1920 × 1080 · GetFrameTime · 45 s",
+    "sample": "5313 / 5790 frames · 1 pair",
+    "status": "Observed",
+    "limit": "Build switch, client crash before E and restart. No causal FPS claim.",
+    "source": "client-results.csv",
+    "higher": true,
+    "change": 25.015871520639067,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Client · city",
+    "title": "0.1% low",
+    "unit": "FPS",
+    "reference": 49.34332261486714,
+    "candidate": 66.79357445813712,
+    "pairs": [
+      [
+        49.34332261486714,
+        66.79357445813712
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "1920 × 1080 · GetFrameTime · 45 s",
+    "sample": "5313 / 5790 frames · 1 pair",
+    "status": "Observed",
+    "limit": "Build switch, client crash before E and restart. No causal FPS claim.",
+    "source": "client-results.csv",
+    "higher": true,
+    "change": 35.36497122310165,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Client · city",
+    "title": "Frametime P50",
+    "unit": "ms",
+    "reference": 8.204,
+    "candidate": 7.689,
+    "pairs": [
+      [
+        8.204,
+        7.689
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "1920 × 1080 · GetFrameTime · 45 s",
+    "sample": "5313 / 5790 frames · 1 pair",
+    "status": "Observed",
+    "limit": "Build switch, client crash before E and restart. No causal FPS claim.",
+    "source": "client-results.csv",
+    "higher": false,
+    "change": -6.277425646026336,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Client · city",
+    "title": "Frametime P95",
+    "unit": "ms",
+    "reference": 11.774,
+    "candidate": 10.569,
+    "pairs": [
+      [
+        11.774,
+        10.569
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "1920 × 1080 · GetFrameTime · 45 s",
+    "sample": "5313 / 5790 frames · 1 pair",
+    "status": "Observed",
+    "limit": "Build switch, client crash before E and restart. No causal FPS claim.",
+    "source": "client-results.csv",
+    "higher": false,
+    "change": -10.234414812298276,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  },
+  {
+    "group": "Client · city",
+    "title": "Frametime P99",
+    "unit": "ms",
+    "reference": 14.083,
+    "candidate": 11.875,
+    "pairs": [
+      [
+        14.083,
+        11.875
+      ]
+    ],
+    "labels": [
+      "Stock A",
+      "Package E"
+    ],
+    "method": "1920 × 1080 · GetFrameTime · 45 s",
+    "sample": "5313 / 5790 frames · 1 pair",
+    "status": "Observed",
+    "limit": "Build switch, client crash before E and restart. No causal FPS claim.",
+    "source": "client-results.csv",
+    "higher": false,
+    "change": -15.67847759710289,
+    "ci": null,
+    "version": "0.2.0-dev",
+    "fxserver": "38435",
+    "date": "2026-12-17",
+    "hardware": "Ryzen 5 7600 / 31.1 GiB / RTX 3060",
+    "os": "Windows 11 x64"
+  }
+]

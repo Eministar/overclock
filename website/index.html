@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OVERCLOCK™ — FiveM Server Performance · STAR Labs</title>
+<meta name="description" content="Explore server-side FiveM optimization by STAR Labs. Compare local FXServer benchmarks, runtime changes and limitations.">
+<script>
+try{document.documentElement.lang=localStorage.getItem('oc-language')==='de'?'de':localStorage.getItem('oc-language')==='en'?'en':((navigator.languages||[]).find(x=>/^(de|en)\b/i.test(x))||navigator.language||'en').slice(0,2).toLowerCase()==='de'?'de':'en'}catch{}
+</script>
+<link rel="stylesheet" href="./src/style.css"><script type="module" src="./src/main.ts"></script></head>
+<body><a class="skip" href="#overview">[Zum Inhalt|Skip to content]</a>
+<header><div class="wrap">
+<a class="logo" href="#overview"><i></i>OVERCLOCK<sup>™</sup></a>
+<nav id="nav"><a href="#overview">[Überblick|Overview]</a><a href="#benchmarks">Benchmarks</a><a href="#technology">[Technik|Technology]</a><a href="#comparison">[Vergleich|Comparison]</a><a href="#roadmap">Roadmap</a><a href="#docs">Docs</a></nav>
+<div class="tools"><select id="lang" aria-label="Sprache / Language"><option value="auto">Auto</option><option value="de">DE</option><option value="en">EN</option></select><a class="git" href="https://github.com/Eministar/overclock">GitHub ↗</a><button id="menu" aria-controls="nav" aria-expanded="false">[Menü|Menu]</button></div>
+</div></header>
+<main class="wrap">
+<section id="overview">
+<div class="hero"><div><small class="version">v0.3.0 &nbsp;·&nbsp; [Entwicklungsvorschau|Development preview]</small>
+<h1>[Mehr Leistung.|More performance.]<br>[Gleiches FiveM.|Same FiveM.]</h1>
+<p>[OVERCLOCK optimiert die Eventverarbeitung und das Lesen von Zahlenwerten direkt im FXServer. Spieler behalten ihren gewohnten FiveM-Client.|OVERCLOCK optimizes event dispatch and numeric reads inside FXServer. Players keep their standard FiveM client.]</p>
+<div class="actions"><a href="#benchmarks">[Messwerte ansehen|Explore benchmarks] ↓</a><a href="#technology">[Funktionsweise|How it works] →</a></div></div>
+<svg id="wave" viewBox="0 0 510 300" aria-hidden="true"><defs><linearGradient id="ink"><stop stop-color="#00d9c5" stop-opacity="0"/><stop offset=".27" stop-color="#00d9c5"/><stop offset=".66" stop-color="#86fff3"/><stop offset="1" stop-color="#00d9c5" stop-opacity="0"/></linearGradient></defs></svg></div>
+<div class="stats">@stats</div></section>
+<section id="benchmarks"><div class="heading"><h2>Benchmarks</h2><a href="./data/results.json">[Alle Daten|All data] ↓ JSON</a></div>
+<p>[Lokale Tests mit Version 0.2.0-dev. Jede Messung vergleicht zwei Varianten. Die Zeitersparnisse lassen sich nicht addieren.|Local measurements from 0.2.0-dev. Each test compares two configurations. Time savings cannot be added together.]</p>
+<div class="panel"><div class="controls"><label>[Testreihe|Workload]<select id="group"></select></label><label>[Messwert|Metric]<select id="metric"></select></label></div><div id="chart" aria-live="polite"></div></div>
+<div class="table-head" id="results"><h3>[Letzte Benchmarks|Latest benchmarks]</h3><label><span class="sr">[Messreihe|Series]</span><select id="series"></select></label></div>
+<div class="results"><table id="latest"><caption id="context"></caption><thead><tr><th scope="col">[Messwert|Metric]</th><th scope="col" id="ref"></th><th scope="col" id="opt"></th><th scope="col">[Änderung|Change]</th></tr></thead><tbody id="measurements"></tbody></table></div>
+<div class="legend"><span>[Zeile auswählen für Details|Select a row for details]</span><a id="raw">CSV ↓</a></div>
+<details><summary>[Methodik und Grenzen|Method and limitations]</summary>
+<p>[A ist der Standardserver. B ist der Referenzbuild für die Lua-Änderung C und den C++-Patch D. E kombiniert beide. G und H testen den Zahlenparser separat. Nach zwei Aufwärmrunden vergleichen wir die Mediane je Prozessstart.|A is stock. B is the reference rebuild for the Lua change C and the C++ patch D. E combines both. G and H isolate the number parser. We compare per-process medians after two warm-up rounds.]</p>
+<p>[Im längeren ESX-Test stieg die Datenbanklatenz P99 von 14 auf 16 ms. Der am stärksten ausgelastete Thread ist nicht zwingend der Hauptthread. Verbesserungen bei Tickzeiten oder Hitch-Warnungen sind unbelegt. Echte Mehrspielerlast steht noch aus.|Database P99 rose from 14 to 16 ms in the longer ESX test. The busiest thread may differ from the main thread. Tick time and hitch reductions remain unproven. Full multiplayer testing is pending.]</p>
+<p>[Die feste Kamera zeigte einmalig 14,8 % mehr FPS. Nach einem Buildwechsel und einem Absturz beim ersten Verbinden mit E lässt sich der Unterschied keiner Serveränderung sicher zuschreiben.|One fixed-camera capture showed 14.8% higher FPS. A build switch and a crash on the first E connection prevent attribution to server changes.]</p></details></section>
+<section id="technology"><h2>[Technik|Technology]</h2>
+<div class="tech"><div><h3>FiveM → FXServer</h3><p>[Der Rust-Builder prüft und sichert den Lua-Scheduler. C++-Module werden zwischen Testläufen ausgetauscht. Python erfasst Messwerte außerhalb des Spielbetriebs.|The Rust builder checks and backs up the Lua scheduler. C++ modules change between runs. Python records measurements outside the game loop.]</p></div>
+<div><h3>C++ / Lua</h3><p>[Lua speichert Handlernamen zwischen. Für ein bis neun Dezimalstellen verwendet C++ einen kürzeren Rechenweg. Andere Eingaben durchlaufen den ursprünglichen Parser. Zugriffsprüfungen bleiben erhalten.|Lua caches handler labels. C++ takes a shorter path for one to nine decimal digits. Other inputs use the original parser. Access checks stay in place.]</p></div></div></section>
+<section id="comparison"><h2>[Vergleich|Comparison]</h2><p>[FiveCore veröffentlicht Herstellerwerte für Build 38781. OVERCLOCK wurde lokal mit Build 38435 getestet. Es gibt keinen kontrollierten Direktvergleich.|FiveCore results are vendor-reported. OVERCLOCK results are measured in our local test environment. No controlled head-to-head benchmark has been conducted.]</p>
+<details><summary>[Funktionen und Plattformen vergleichen|Compare features and platforms]</summary><div class="scroll" tabindex="0"><table><thead><tr><th>[Bereich|Area]</th><th>FXServer</th><th>FiveCore</th><th>OVERCLOCK</th></tr></thead><tbody id="features"></tbody></table></div>
+<p>[FiveCore-Angaben sind nicht unabhängig geprüft. Der Einstiegspreis gilt laut Anbieter für 30 Tage und bis zu 256 Slots.|FiveCore claims are not independently verified. The vendor quotes the entry price for 30 days and up to 256 slots.]</p><a href="https://fivecore.net/">FiveCore ↗</a> · <a href="https://docs.fivem.net/docs/server-manual/setting-up-a-server/">Cfx.re ↗</a></details></section>
+<section id="roadmap"><h2>Roadmap</h2>
+<dl><dt>[Umgesetzt|Implemented]</dt><dd>[Rust-Builder, Sicherung und Wiederherstellung, Ressourcenanalyse, Benchmarks und Regressionsprüfung|Rust builder, backup and rollback, resource analyzer, benchmarks and regression detection]</dd>
+<dt>[Experimentell|Experimental]</dt><dd>[Event-Dispatch, Lua-Scheduler, Zahlenparser|Event dispatch, Lua scheduler, number parser]</dd>
+<dt>[In Arbeit|In development]</dt><dd>[Native Aufrufe, Kompatibilität, wiederholte Clientmessungen|Native calls, compatibility, repeated client captures]</dd>
+<dt>[Geplant|Planned]</dt><dd>[Multithreading, JSON, MsgPack, OneSync, Netzwerk, Streaming, Linux, Installer, Updates, Wiederanlauf und Dashboard|Multithreading, JSON, MsgPack, OneSync, networking, streaming, Linux, installer, updates, crash recovery and dashboard]</dd></dl></section>
+<section id="docs"><h2>[Dokumentation|Documentation]</h2>
+<p>[Version 0.3.0 ergänzt die Messdaten aus 0.2.0-dev um diese Website und den Datenexport. Für die Offline-Tests unter Windows x64 brauchst du Rust, Python 3.14 und den Quellordner. Die Vorschau enthält keine Serverdateien.|Version 0.3.0 adds this site and a data export to the 0.2.0-dev measurements. Offline checks require Windows x64, Rust, Python 3.14 and the source directory. The preview excludes server binaries.]</p>
+<pre>cargo build --release --locked
+python -m pip install -r benchmarks/requirements.txt
+python -m unittest discover -s tests</pre>
+<a href="https://github.com/Eministar/overclock">GitHub ↗</a> · <a href="https://github.com/Eministar/overclock/releases">Releases ↗</a> · <a href="https://github.com/Eministar/overclock/issues">Issues ↗</a></section>
+</main><footer class="wrap"><b>STAR Labs · Engineered for Performance.</b><p>[Unabhängiges Projekt ohne Verbindung zu Rockstar Games, Cfx.re oder FiveM. Experimentell und noch nicht produktionsreif. Kommerzielle Vertriebsrechte sind in Prüfung.|Independent project unaffiliated with Rockstar Games, Cfx.re or FiveM. Experimental and not ready for production. Commercial distribution rights remain under review.]</p></footer></body></html>
